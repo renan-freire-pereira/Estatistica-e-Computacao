@@ -1,10 +1,10 @@
-# 📊 Análise Descritiva de Desempenho no Enade 2025
+#  Análise Descritiva de Desempenho no Enade 2025
 
 Este projeto tem como objetivo realizar uma análise exploratória e descritiva das notas do **Enade 2025** a partir dos microdados oficiais do **Inep**, utilizando exclusivamente medidas de **posição** e **dispersão**.
 
 ---
 
-## 🎯 Objetivo Geral
+##  Objetivo Geral
 
 Analisar e comparar o desempenho geral dos estudantes (`NT_GER`) na edição de 2025 do Enade considerando três recortes institucionais e de ingresso:
 
@@ -15,7 +15,7 @@ O foco está em identificar as medidas de tendência central e avaliar o grau de
 
 ---
 
-## ❓ Perguntas de Pesquisa
+##  Perguntas de Pesquisa
 
 ### 1. Recorte Geral
 * **Tendência Central (Geral):** Entre estudantes de Universidades Públicas e Universidades Privadas, quem apresentou a maior **média** e a maior **mediana** na Nota Geral (`NT_GER`)? Há uma diferença expressiva entre a média e a mediana dentro de cada uma dessas populações?
@@ -25,7 +25,7 @@ O foco está em identificar as medidas de tendência central e avaliar o grau de
 * **Dispersão:** Qual dos dois recortes (estudantes de pública vs particular) apresenta maior **variabilidade** nos resultados (avaliada pelo **desvio padrão**, **amplitude** e **coeficiente de variação**)? Quem possui um desempenho mais homogêneo?
 
 
-## 📐 Metodologia e Métricas
+##  Metodologia e Métricas
 
 Para responder às perguntas propostas, serão calculados os seguintes indicadores para cada recorte:
 
@@ -39,7 +39,7 @@ Para responder às perguntas propostas, serão calculados os seguintes indicador
 
 ---
 
-## 📂 Fonte dos Dados
+##  Fonte dos Dados
 
 Os dados utilizados nesta análise são os **Microdados do Enade**, disponibilizados publicamente pelo Inep no portal [Gov.br](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enade).
 
@@ -50,9 +50,9 @@ Os dados utilizados nesta análise são os **Microdados do Enade**, disponibiliz
 
 ---
 
-## 📊 Resultados
+##  Resultados
 
-## 📝 Análise Descritiva
+##  Análise Descritiva
 
 * **Tendência Central:** No resumo geral dos dados, a média das universidades públicas foi de **67,63** pontos (mediana de **69,50**), enquanto nas universidades privadas a média foi de **58,00** pontos (mediana de **58,10**). As instituições públicas apresentaram os maiores valores centrais, com uma diferença de **9,63 pontos** na média e **11,40 pontos** na mediana.
 * **Média vs. Mediana (Assimetria):** Dentro de cada grupo, não houve uma distância extrema entre a média e a mediana — nas públicas a diferença foi de **−1,87** ponto (notas mais baixas puxaram levemente a média para baixo) e nas privadas foi de apenas **−0,10** ponto (distribuição bem próxima da simetria).
