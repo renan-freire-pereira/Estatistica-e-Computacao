@@ -2,18 +2,14 @@
 
 Este projeto tem como objetivo realizar uma análise exploratória e descritiva das notas do **Enade 2025** a partir dos microdados oficiais do **Inep**, utilizando exclusivamente medidas de **posição** e **dispersão**.
 
----
-
 ##  Objetivo Geral
 
-Analisar e comparar o desempenho geral dos estudantes (`NT_GER`) na edição de 2025 do Enade considerando três recortes institucionais e de ingresso:
+Analisar e comparar o desempenho geral dos estudantes (`NT_GER`) na edição de 2025 do Enade considerando dois recortes institucionais e de ingresso:
 
 * **Universidades Públicas**
 * **Universidades Privadas** 
 
 O foco está em identificar as medidas de tendência central e avaliar o grau de variabilidade das notas em cada grupo.
-
----
 
 ##  Perguntas de Pesquisa
 
@@ -37,8 +33,6 @@ Para responder às perguntas propostas, serão calculados os seguintes indicador
 | **Desvio Padrão ($DP$)** | O quanto, em média, as notas se afastam da média do grupo (em pontos). |
 | **Coeficiente de Variação ($CV$)** | Dispersão relativa em porcentagem ($(DP / \text{Média}) \times 100$), ideal para comparar os grupos de forma justa. |
 
----
-
 ##  Fonte dos Dados
 
 Os dados utilizados nesta análise são os **Microdados do Enade**, disponibilizados publicamente pelo Inep no portal [Gov.br](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enade).
@@ -47,8 +41,6 @@ Os dados utilizados nesta análise são os **Microdados do Enade**, disponibiliz
 * `NT_GER`: Nota geral da prova (composta por 25% de `NT_FG` e 75% de `NT_CE`).
 * `CO_CURSO`: Código identificador do curso.
 * Categoria administrativa da instituição e indicadores de ingresso por políticas de inclusão social/bolsa (`QE11` / `QE13`).
-
----
 
 ##  Resultados
 
@@ -72,7 +64,6 @@ Os dados utilizados nesta análise são os **Microdados do Enade**, disponibiliz
 | **Coeficiente de Variação (CV)** | `22.75%` | `27.77%` |
 | **Amplitude** | `98.20` | `97.60` |
 
----
 
 ### 2. Resultados por Grupo / Área (`CO_GRUPO`)
 
